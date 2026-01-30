@@ -1,0 +1,324 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+body{
+    background-color: #f8e9e9;
+    
+}
+
+.img_fundo {
+    display: flex;
+    flex-direction: column;  /* Empilha os textos um embaixo do outro */
+    justify-content: center; /* Centraliza verticalmente */
+    align-items: center;     /* Centraliza horizontalmente */
+    text-align: center;      /* Garante que as linhas de texto fiquem centradas */
+    
+    width: 100vw;
+    height: 70vh;
+    
+    /* Usando a técnica do gradiente para o texto não ficar transparente */
+    background-image: linear-gradient(rgba(190, 190, 190, 0.5), rgba(180, 180, 180, 0.5)), 
+                      url(https://images.unsplash.com/photo-1522335789203-aabd1fc54bc9?auto=format&fit=crop&q=80);
+    background-size: cover;
+    background-position: center;
+    color: rgb(0, 0, 0);            /* Cor do texto */
+}
+.menu {
+    width: 100vw;
+    height: 7vh;
+    background-color: rgba(255, 255, 255, 0.6); /* Fundo branco semitransparente */
+    
+    /* Melhora a legibilidade com desfoque no que está atrás */
+    backdrop-filter: blur(10px); 
+    -webkit-backdrop-filter: blur(10px); /* Suporte para Safari */
+
+    /* Alinhamento dos itens do menu (exemplo) */
+    display: flex;
+    align-items: center;
+    padding: 0;
+    
+    /* Fixar no topo se for um menu de navegação */
+    position: fixed;
+    top: 0;
+    z-index: 1000;
+}
+.info_menu {
+    display: flex;
+    justify-content: space-between;
+    align-items: center; 
+    margin: 0 1em; 
+    height: 100%; 
+    width: 100vw;
+}
+.nome_loja{
+    font-size: 26px;
+}
+.navegador_menu{
+    display: flex;
+    gap: 10%;
+    padding-right: 1em;
+}
+.navegador_menu ul {
+    display: flex;          
+    list-style: none;       
+    margin: 0;
+    padding: 0;
+    gap: 40px;              
+}
+
+.navegador_menu li {
+    font-family: sans-serif;
+    font-weight: bold;
+    color: #554d4d;            
+    cursor: pointer;        
+    transition: 0.3s;       
+}
+
+.navegador_menu li:hover {
+    color:rgb(161, 96, 96);         
+}
+
+.texto01{
+    color: rgb(161, 96, 96) ;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    margin-bottom: 0.5em;
+    letter-spacing: 6px;
+}
+.texto02{
+    font-size: 50px;
+    text-align: center;
+    margin-bottom: 0.5em;
+    
+}
+.texto03{
+    font-size: 16px;
+    margin-bottom: 0.5em;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    color: #554d4d;
+}
+.nav{
+    display: none;
+}
+.explorar{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: rgb(161, 96, 96);
+    width: 200px;
+    height: 50px;
+    border-radius: 30px;
+    margin-top: 3em;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    color: white;
+    font-weight: 500;
+    box-shadow: 5px 5px 10px rgb(0, 0, 0);
+}
+.texto{
+    max-width: 500px;
+    display: flex;
+    flex-direction: column;
+    padding: 1.5em;
+    margin-top: 3em;
+    gap: 1em;
+    color: #4b4949;
+}
+.texto h3{
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    color: #6b6969;
+    font-weight: 100;
+}
+
+.container{
+    margin: auto;
+    max-width: 1080px;
+}
+.lanc{
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-weight: 100;
+    font-size: 16px;
+    letter-spacing: 3px;
+    text-decoration:underline ;
+    text-decoration-color:rgb(161, 96, 96); 
+    text-underline-offset: 8px; 
+    text-decoration-thickness: 2px;
+    display: flex;
+    justify-content: flex-end;
+    padding: 2em;
+}
+.produtos{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 30px;
+    
+}
+.formato{
+    color: black;
+    width: 300px;
+    height: 500px;
+    background-color: rgb(255, 255, 255);
+    border-radius: 20px;
+    border: 1px solid rgb(161, 96, 96, 0.5);
+    box-shadow: 2px 2px 10px rgb(63, 63, 63);
+    overflow: hidden;
+    margin: 20px;
+    padding-bottom: 20px;
+}
+.menssagem{
+    margin: 4em 0;
+    background-color: white;
+    width: 100vw;
+    border: 1px solid rgb(161, 96, 96, 0.5);
+}
+.menssagem .container {
+    font-size: 32px;
+    font-style: italic; 
+    font-weight: 600;
+    color: rgb(165, 81, 81); 
+    max-width: 500px; 
+    text-align: center; 
+    padding-top: 3em;
+    padding-left:0.5em;
+    padding-right: 0.5em;
+    
+}
+.fundador{
+    text-align: center;
+    margin: 3em;
+    margin-bottom: 5em;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-weight: 200;
+    letter-spacing: 2px;
+    color: #888787;
+    font-size: 15px;
+}
+.txt01{
+    font-size: 25px;
+    font-weight: 200;
+    padding: 1em;
+    color: #554d4d;
+}
+.txt02{
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-weight:lighter;
+    padding: 1.5em;
+    color: #554d4d;
+    letter-spacing: 1px;
+}
+.menu_rodape, .social {
+    padding: 2em;
+}
+.menu_rodape ul {
+    display: flex;
+    flex-direction: column; /* Força os itens a ficarem um abaixo do outro */
+    list-style: none;       /* Remove as bolinhas */
+    padding: 0;             /* Remove o recuo padrão do navegador */
+    margin: 0;
+    gap: 16px;              /* Espaçamento entre os links */
+}
+
+.menu_rodape h4 {
+    margin-bottom: 15px;    /* Espaço entre o título MENU e a lista */
+    font-weight: bold;
+    letter-spacing: 1px;
+}
+
+.menu_rodape li {
+    cursor: pointer;
+    transition: 0.3s;
+    color: #554d4d;
+    font-size: 16px;
+}
+
+.menu_rodape li:hover {
+    padding-left: 5px;      /* Pequeno efeito de deslocamento ao passar o mouse */
+    color: rgb(161, 96, 96); /* Usa aquela cor que você escolheu antes */
+}
+.direitos{
+    text-align: center;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-size: 14px;
+    color: #6b6969;
+    padding: 30px;
+}
+.social img{
+    height: 35px;
+    padding: 1em;
+}
+/* 1. Container Principal do Card */
+
+
+/* 2. Área da Foto (Removido o conflito de altura) */
+.foto_gloss {
+    width: 100%;
+    height: 300px; /* Altura fixa para manter o padrão visual */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #f9f9f9;
+    overflow: hidden;
+}
+
+.foto_gloss img {
+    max-height: 85%;
+    max-width: 85%;
+    object-fit: contain;
+    transition: transform 0.3s ease;
+}
+
+.foto_gloss img:hover {
+    transform: scale(1.05);
+}
+
+/* 3. Textos e Títulos */
+.titulo {
+    font-size: 16px;
+    font-weight: bold;
+    color: #333;
+    padding: 15px 15px 5px 15px;
+    text-align: center;
+    font-family: 'Inter', sans-serif;
+    line-height: 1.4;
+}
+
+.Gloss.formato p {
+    font-size: 14px;
+    color: #666;
+    padding: 0 15px;
+    margin-bottom: 20px;
+    text-align: center;
+    line-height: 1.4;
+}
+
+/* 4. Rodapé do Card (Preço e Botão) */
+.valor {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 15px;
+    margin-top: auto; /* Mantém o alinhamento mesmo com textos curtos */
+}
+
+.preco {
+    font-size: 30px;
+    font-weight: 700;
+    color: rgb(161, 96, 96);
+    padding-left: 1em;
+}
+
+.carrinho {
+    background-color: rgb(161, 96, 96);
+    color: white;
+    padding: 8px 15px;
+    border-radius: 5px;
+    font-size: 13px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.carrinho:hover {
+    background-color: rgb(130, 75, 75);
+}
